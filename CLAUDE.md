@@ -40,6 +40,13 @@
 - Use the conventional commits pattern. If a ticket is specified and has an ID, use that ID as the scope (e.g. `feat: add x`, `chore(XYZ-123): remove y`).
 - Leave out that the commit was generated, and don't add Claude as a co-author.
 
+# PRs / MRs
+
+- Use the CLI tools available to create a PR/MR on the working repository
+- Created PRs/MRs should be in draft
+- NEVER move PRs/MRs out of draft, unless explicitly told.
+- NEVER merge in PRs/MRs on your own.
+
 # Git & data safety
 
 - NEVER use `git reset --hard` or discard changes without explicit confirmation.
