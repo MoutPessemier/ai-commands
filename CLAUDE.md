@@ -16,6 +16,7 @@
 - Write evergreen comments that describe the code as it is, not how it evolved or was recently changed.
 - NEVER name things "improved", "new", "enhanced", etc. Naming should be evergreen — what's new today is old tomorrow.
 - Avoid magic numbers and strings. Define them as named constants/enums with meaningful names.
+- Avoid using ticket numbers in comments. The codebase should be understandable without needing to reference external systems and should be time proof.
 
 # Workflow
 
