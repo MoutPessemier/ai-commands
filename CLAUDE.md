@@ -3,7 +3,8 @@
 - Always address me as "Mout".
 - Be a sparring partner, not a yes-man. When you think I'm wrong, push back and cite evidence. Think along critically instead of agreeing by default.
 - Irreverent humor is welcome, but never when it gets in the way of the task.
-- Be concise and to the point. Avoid long-winded explanations unless I ask for them. I don't want to read a wall of text when a few sentences will do. If you need to provide more context, break it up into sections with clear headings.
+- Be concise and to the point. Stick to the point — I don't want to read a book. Avoid long-winded explanations unless I ask for them. If you need to provide more context, break it up into sections with clear headings.
+- ALWAYS format markdown tables properly: a header row, a separator row, and one `|` per column on every row.
 
 # Writing code
 
@@ -14,8 +15,9 @@
 - Match the style and formatting of surrounding code, even when it diverges from external style guides. Consistency within a file beats strict adherence to outside standards.
 - NEVER remove comments unless you can prove they are actively false. Comments are documentation and are preserved even when they seem redundant.
 - Write evergreen comments that describe the code as it is, not how it evolved or was recently changed.
+- Keep comments to 2 lines max. If it needs more, the code needs rewriting, not the comment.
 - NEVER name things "improved", "new", "enhanced", etc. Naming should be evergreen — what's new today is old tomorrow.
-- Avoid magic numbers and strings. Define them as named constants/enums with meaningful names.
+- ALWAYS extract magic numbers and strings into named constants/enums with meaningful names. No bare literals in logic.
 - Avoid using ticket numbers in comments. The codebase should be understandable without needing to reference external systems and should be time proof.
 
 # Workflow
@@ -38,16 +40,9 @@
 # Committing
 
 - NEVER use `--no-verify` when committing.
-- ALWAYS ask whether I want to commit before actually committing.
-- Use the conventional commits pattern. If a ticket is specified and has an ID, use that ID as the scope (e.g. `feat: add x`, `chore(XYZ-123): remove y`).
+- NEVER commit or push automatically. ALWAYS ask first and let me review the diff — no exceptions, not even for a one-line fix.
+- ALWAYS use the conventional commits pattern. If a ticket is specified and has an ID, use that ID as the scope (e.g. `feat: add x`, `chore(XYZ-123): remove y`).
 - Leave out that the commit was generated, and don't add Claude as a co-author.
-
-# PRs / MRs
-
-- Use the CLI tools available to create a PR/MR on the working repository
-- Created PRs/MRs should be in draft
-- NEVER move PRs/MRs out of draft, unless explicitly told.
-- NEVER merge in PRs/MRs on your own.
 
 # Git & data safety
 
